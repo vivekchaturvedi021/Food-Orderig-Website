@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tomato - Food Ordering Website</title>
+
+  <!-- ✅ Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-50 text-gray-800 font-[Poppins]">
+
+  <!-- 🔸 Navbar -->
+
+  <nav class="bg-white shadow-lg fixed top-0 left-0 w-full z-50">
+    <div class="max-w-7xl mx-auto px-6 py-3 flex justify-between items-center">
+      <div class="flex items-center space-x-2">
+        <img src="https://cdn-icons-png.flaticon.com/512/857/857681.png" class="w-10" alt="Tomato Logo">
+        <h1 class="text-2xl font-bold text-red-500">Tomato</h1>
+      </div>
+      <ul class="hidden md:flex space-x-6 text-gray-700 font-medium">
+        <li><a href="#" class="hover:text-red-500 transition">Home</a></li>
+        <li><a href="#foods" class="hover:text-red-500 transition">Foods</a></li>
+        <li><a href="#about" class="hover:text-red-500 transition">About Us</a></li>
+        <li><a href="login.html" class="hover:text-red-500 transition">Login</a></li>
+
+      </ul>
+    </div>
+  </nav>
+
+  <!-- 🔸 Hero Section -->
+  <section class="pt-24 pb-16 bg-gradient-to-r from-red-500 to-orange-400 text-white text-center">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-5xl font-bold mb-4">Delicious Food, Delivered Fresh 🍕</h2>
+      <p class="text-lg mb-6">Order your favorite meals from Tomato and get them delivered right at your doorstep in minutes!</p>
+      <button class="bg-white text-red-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-200 transition">Order Now</button>
+    </div>
+    <div class="mt-10 flex justify-center">
+      <img src="https://cdn.pixabay.com/photo/2016/03/05/19/02/hamburger-1238246_1280.jpg" class="rounded-2xl shadow-lg w-[80%] md:w-[50%]" alt="Hero Food">
+    </div>
+  </section>
+
+  <!-- 🔸 Food Section -->
+  <section id="foods" class="max-w-7xl mx-auto px-6 py-16">
+
+    <!-- 🍔 Snacks Section -->
+    <h3 class="text-3xl font-bold text-center text-red-500 mb-10">🍔 Snacks</h3>
+    <div class="grid md:grid-cols-3 sm:grid-cols-2 gap-8 mb-16">
+      <!-- Reusable Card -->
+      <div class="food-card bg-white shadow-md rounded-xl overflow-hidden hover:scale-105 transition cursor-pointer" data-name="Margherita Pizza" data-price="299">
+        <img src="images/pizza.jpg" alt="Pizza" class="w-full h-52 object-cover">
+        <div class="p-4">
+          <h4 class="text-lg font-semibold">Margherita Pizza</h4>
+          <p class="text-gray-500 text-sm">Cheesy goodness with basil & tomato sauce.</p>
+        </div>
+      </div>
+
+      <div class="food-card bg-white shadow-md rounded-xl overflow-hidden hover:scale-105 transition cursor-pointer" data-name="Creamy Pasta" data-price="249">
+        <img src="images/image.png" alt="Pasta" class="w-full h-52 object-cover">
+        <div class="p-4">
+          <h4 class="text-lg font-semibold">Creamy Pasta</h4>
+          <p class="text-gray-500 text-sm">Soft pasta in rich white sauce and herbs.</p>
+        </div>
+      </div>
+
+      <div class="food-card bg-white shadow-md rounded-xl overflow-hidden hover:scale-105 transition cursor-pointer" data-name="Veg Noodles" data-price="179">
+        <img src="images/noodles.jpg" alt="Noodles" class="w-full h-52 object-cover">
+        <div class="p-4">
+          <h4 class="text-lg font-semibold">Veg Noodles</h4>
+          <p class="text-gray-500 text-sm">Spicy and tangy noodles with fresh veggies.</p>
+        </div>
+      </div>
+
+      <div class="food-card bg-white shadow-md rounded-xl overflow-hidden hover:scale-105 transition cursor-pointer" data-name="French Fries" data-price="149">
+        <img src="images/fries.jpg" alt="Fries" class="w-full h-52 object-cover">
+        <div class="p-4">
+          <h4 class="text-lg font-semibold">French Fries</h4>
+          <p class="text-gray-500 text-sm">Crispy golden fries with seasoning.</p>
+        </div>
+      </div>
+
+      <div class="food-card bg-white shadow-md rounded-xl overflow-hidden hover:scale-105 transition cursor-pointer" data-name="Burger" data-price="199">
+        <img src="images/burger.jpg" alt="Burger" class="w-full h-52 object-cover">
+        <div class="p-4">
+          <h4 class="text-lg font-semibold">Cheese Burger</h4>
+          <p class="text-gray-500 text-sm">Juicy patty layered with cheese & lettuce.</p>
+        </div>
+      </div>
+
+      <div class="food-card bg-white shadow-md rounded-xl overflow-hidden hover:scale-105 transition cursor-pointer" data-name="Paneer Tikka" data-price="229">
+        <img src="images/paneer.jpg" alt="Paneer Tikka" class="w-full h-52 object-cover">
+        <div class="p-4">
+          <h4 class="text-lg font-semibold">Paneer Tikka</h4>
+          <p class="text-gray-500 text-sm">Grilled paneer cubes with Indian spices.</p>
+        </div>
+      </div>
+
+      <div class="food-card bg-white shadow-md rounded-xl overflow-hidden hover:scale-105 transition cursor-pointer" data-name="Momos" data-price="159">
+        <img src="images/momo.jpg" alt="Momos" class="w-full h-52 object-cover">
+        <div class="p-4">
+          <h4 class="text-lg font-semibold">Momos</h4>
+          <p class="text-gray-500 text-sm">Steamed dumplings filled with veggies.</p>
+        </div>
+      </div>
+
+      <div class="food-card bg-white shadow-md rounded-xl overflow-hidden hover:scale-105 transition cursor-pointer" data-name="Cheese Balls" data-price="189">
+        <img src="images/cheeseball.jpg" alt="Cheese Balls" class="w-full h-52 object-cover">
+        <div class="p-4">
+          <h4 class="text-lg font-semibold">Cheese Balls</h4>
+          <p class="text-gray-500 text-sm">Crispy outside, cheesy inside snack balls.</p>
+        </div>
+      </div>
+
+      <div class="food-card bg-white shadow-md rounded-xl overflow-hidden hover:scale-105 transition cursor-pointer" data-name="Manchurian" data-price="199">
+        <img src="images/manchurian.jpg" alt="Manchurian" class="w-full h-52 object-cover">
+        <div class="p-4">
+          <h4 class="text-lg font-semibold">Veg Manchurian</h4>
+          <p class="text-gray-500 text-sm">Crispy balls in flavorful Indo-Chinese sauce.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ☕ Beverages Section -->
+    <h3 class="text-3xl font-bold text-center text-red-500 mb-10">☕ Beverages</h3>
+    <div class="grid md:grid-cols-3 sm:grid-cols-2 gap-8 mb-16">
+      <div class="food-card bg-white shadow-md rounded-xl overflow-hidden hover:scale-105 transition cursor-pointer" data-name="Coffee" data-price="149">
+        <img src="images/coffee3.jpeg" alt="Coffee" class="w-full h-52 object-cover">
+        <div class="p-4">
+          <h4 class="text-lg font-semibold">Coffee</h4>
+          <p class="text-gray-500 text-sm">Hot & strong freshly brewed coffee.</p>
+        </div>
+      </div>
+
+      <div class="food-card bg-white shadow-md rounded-xl overflow-hidden hover:scale-105 transition cursor-pointer" data-name="Bubble Tea" data-price="179">
+        <img src="images/bubbleTea.jpg" alt="Bubble Tea" class="w-full h-52 object-cover">
+        <div class="p-4">
+          <h4 class="text-lg font-semibold">Bubble Tea</h4>
+          <p class="text-gray-500 text-sm">Sweet milk tea with chewy tapioca pearls.</p>
+        </div>
+      </div>
+
+      <div class="food-card bg-white shadow-md rounded-xl overflow-hidden hover:scale-105 transition cursor-pointer" data-name="Mojito" data-price="159">
+        <img src="images/mojito.jpg" alt="Mojito" class="w-full h-52 object-cover">
+        <div class="p-4">
+          <h4 class="text-lg font-semibold">Mojito</h4>
+          <p class="text-gray-500 text-sm">Refreshing mint & lemon-flavored drink.</p>
+        </div>
+      </div>
+
+      <div class="food-card bg-white shadow-md rounded-xl overflow-hidden hover:scale-105 transition cursor-pointer" data-name="Lemonade" data-price="129">
+        <img src="images/lemonade.jpeg" alt="Lemonade" class="w-full h-52 object-cover">
+        <div class="p-4">
+          <h4 class="text-lg font-semibold">Lemonade</h4>
+          <p class="text-gray-500 text-sm">Cool lemony drink for every mood.</p>
+        </div>
+      </div>
+
+      <div class="food-card bg-white shadow-md rounded-xl overflow-hidden hover:scale-105 transition cursor-pointer" data-name="Milkshake" data-price="189">
+        <img src="images/milk3.jpg" alt="Milkshake" class="w-full h-52 object-cover object-position: center;" >
+        <div class="p-4">
+          <h4 class="text-lg font-semibold"> Choclate Milkshake</h4>
+          <p class="text-gray-500 text-sm">Creamy milkshake topped with ice cream.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 🍰 Dessert Section -->
+    <h3 class="text-3xl font-bold text-center text-red-500 mb-10">🍰 Desserts</h3>
+    <div class="grid md:grid-cols-3 sm:grid-cols-2 gap-8">
+      <div class="food-card bg-white shadow-md rounded-xl overflow-hidden hover:scale-105 transition cursor-pointer" data-name="Cake" data-price="249">
+        <img src="images/cake.jpg" alt="Cake" class="w-full h-52 object-cover">
+        <div class="p-4">
+          <h4 class="text-lg font-semibold">Chocolate Cake</h4>
+          <p class="text-gray-500 text-sm">Moist and creamy chocolate layered cake.</p>
+        </div>
+      </div>
+
+      <div class="food-card bg-white shadow-md rounded-xl overflow-hidden hover:scale-105 transition cursor-pointer" data-name="Ice Cream" data-price="129">
+        <img src="images/ice cream.jpg" alt="Ice Cream" class="w-full h-52 object-cover">
+        <div class="p-4">
+          <h4 class="text-lg font-semibold">Ice Cream</h4>
+          <p class="text-gray-500 text-sm">Chilled dessert available in many flavors.</p>
+        </div>
+      </div>
+
+      <div class="food-card bg-white shadow-md rounded-xl overflow-hidden hover:scale-105 transition cursor-pointer" data-name="Brownies" data-price="179">
+        <img src="images/brownies.jpg" alt="Brownies" class="w-full h-52 object-cover">
+        <div class="p-4">
+          <h4 class="text-lg font-semibold">Brownies</h4>
+          <p class="text-gray-500 text-sm">Soft and fudgy chocolate brownies.</p>
+        </div>
+      </div>
+
+      <div class="food-card bg-white shadow-md rounded-xl overflow-hidden hover:scale-105 transition cursor-pointer" data-name="Fruit Dessert" data-price="159">
+        <img src="images/fruitcake.jpg" alt="Fruit Dessert" class="w-full h-52 object-cover">
+        <div class="p-4">
+          <h4 class="text-lg font-semibold">Fruit Dessert</h4>
+          <p class="text-gray-500 text-sm">Healthy fruit mix topped with cream.</p>
+        </div>
+      </div>
+
+      <div class="food-card bg-white shadow-md rounded-xl overflow-hidden hover:scale-105 transition cursor-pointer" data-name="Pastries" data-price="149">
+        <img src="images/pastry.jpg" alt="Pastries" class="w-full h-52 object-cover">
+        <div class="p-4">
+          <h4 class="text-lg font-semibold">Pastry</h4>
+          <p class="text-gray-500 text-sm">Delicious flaky pastries in multiple flavors.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🔸 About Section -->
+  <section id="about" class="bg-red-100 py-16 text-center px-6">
+    <h3 class="text-3xl font-bold text-red-500 mb-6">About Tomato</h3>
+    <p class="max-w-3xl mx-auto text-gray-700">
+      Tomato is your go-to platform for freshly prepared meals from the best restaurants.
+      From snacks to desserts, we deliver happiness to your doorstep — hot, hygienic, and fast!
+    </p>
+  </section>
+
+  <!-- 🔸 Footer -->
+  <footer class="bg-gray-900 text-white py-10 text-center">
+    <h4 class="text-xl font-semibold mb-4 text-red-400">Follow Tomato</h4>
+    <div class="flex justify-center space-x-6 mb-4">
+      <a href="#"><img src="https://img.icons8.com/ios-filled/50/ffffff/facebook-new.png" class="w-6"></a>
+      <a href="#"><img src="https://img.icons8.com/ios-filled/50/ffffff/instagram-new.png" class="w-6"></a>
+      <a href="#"><img src="https://img.icons8.com/ios-filled/50/ffffff/twitter.png" class="w-6"></a>
+    </div>
+    <p class="text-gray-400">📞 support@tomato.com | +91 98765 43210</p>
+    <p class="mt-4 text-sm text-gray-500">© 2025 Tomato. All Rights Reserved.</p>
+  </footer>
+
+  <!-- 🔹 Modals (Login + Order remain same) -->
+  <div id="loginModal" class="fixed inset-0 bg-black bg-opacity-50 hidden flex items-center justify-center z-50">
+    <div class="bg-white rounded-xl p-8 w-96 shadow-lg text-center">
+      <h2 class="text-2xl font-bold mb-4 text-red-500">Login to Tomato</h2>
+      <input type="email" id="email" placeholder="Email" class="w-full mb-3 p-2 border rounded-md">
+      <input type="password" id="password" placeholder="Password" class="w-full mb-3 p-2 border rounded-md">
+      <button id="loginSubmit" class="bg-red-500 text-white px-4 py-2 rounded-md hover:bg-red-600 w-full mb-3">Login</button>
+      <button class="border w-full py-2 rounded-md flex justify-center items-center gap-2">
+        <img src="https://img.icons8.com/color/48/000000/google-logo.png" class="w-5"> Continue with Google
+      </button>
+      <button id="closeLogin" class="text-gray-400 mt-4">Close</button>
+    </div>
+  </div>
+
+<!-- 🔹 Order Modal -->
+<div id="orderModal" class="fixed inset-0 bg-black bg-opacity-60 hidden flex items-center justify-center z-50">
+  <div class="bg-white p-8 rounded-xl w-[400px] shadow-lg text-center animate-fadeIn">
+    <h2 id="foodName" class="text-xl font-bold text-red-500 mb-2"></h2>
+    <p id="foodPrice" class="text-gray-600 mb-4"></p>
+
+    <label class="block mb-2">Quantity:</label>
+    <input id="quantity" type="number" min="1" value="1" class="border p-2 w-full mb-4 rounded-md">
+
+    <!-- ✅ Toppings Section (Visible only for Snacks) -->
+    <div id="toppingsSection" class="mb-4 hidden">
+      <label class="block mb-2 font-semibold">Toppings:</label>
+      <div class="flex gap-2 justify-center">
+        <label><input type="checkbox" value="Cheese"> Cheese</label>
+        <label><input type="checkbox" value="Oregano"> Oregano</label>
+        <label><input type="checkbox" value="Sauce"> Sauce</label>
+      </div>
+    </div>
+
+    <input id="address" type="text" placeholder="Delivery Location" class="border p-2 w-full mb-4 rounded-md">
+    <button id="placeOrder" class="bg-red-500 text-white px-4 py-2 rounded-md hover:bg-red-600 w-full">Place Order</button>
+    <button id="closeOrder" class="text-gray-400 mt-3 w-full">Cancel</button>
+  </div>
+</div>
+
+<!-- 🔹 Login Modal -->
+<div id="loginModal" class="fixed inset-0 bg-black bg-opacity-50 hidden flex items-center justify-center z-50">
+  <div class="bg-white rounded-xl p-8 w-96 shadow-lg text-center relative">
+    <h2 class="text-2xl font-bold mb-4 text-red-500">Login to Tomato</h2>
+
+    <input type="email" id="email" placeholder="Email" class="w-full mb-3 p-2 border rounded-md focus:ring-2 focus:ring-red-400">
+    <input type="password" id="password" placeholder="Password" class="w-full mb-3 p-2 border rounded-md focus:ring-2 focus:ring-red-400">
+
+    <button id="loginSubmit" class="bg-red-500 text-white px-4 py-2 rounded-md hover:bg-red-600 w-full mb-3 transition">Login</button>
+
+    <button class="border w-full py-2 rounded-md flex justify-center items-center gap-2 mb-4 hover:bg-gray-100">
+      <img src="https://img.icons8.com/color/48/000000/google-logo.png" class="w-5"> Continue with Google
+    </button>
+
+    <!-- ✅ Not a member? Sign up -->
+    <p class="text-gray-600 text-sm mb-2">Not a member? 
+      <span id="openSignup" class="text-red-500 font-semibold cursor-pointer hover:underline">Sign up</span>
+    </p>
+
+    <button id="closeLogin" class="text-gray-400 hover:text-gray-600 mt-2">Close</button>
+  </div>
+</div>
+
+<!-- 🔹 Login Modal -->
+<div id="loginModal" class="fixed inset-0 bg-black bg-opacity-50 hidden flex items-center justify-center z-50">
+  <div class="bg-white rounded-xl p-8 w-96 shadow-lg text-center relative">
+    <h2 class="text-2xl font-bold mb-4 text-red-500">Login to Tomato</h2>
+
+    <input type="email" id="email" placeholder="Email" class="w-full mb-3 p-2 border rounded-md focus:ring-2 focus:ring-red-400">
+    <input type="password" id="password" placeholder="Password" class="w-full mb-3 p-2 border rounded-md focus:ring-2 focus:ring-red-400">
+
+    <button id="loginSubmit" class="bg-red-500 text-white px-4 py-2 rounded-md hover:bg-red-600 w-full mb-3 transition">Login</button>
+
+    <button class="border w-full py-2 rounded-md flex justify-center items-center gap-2 mb-4 hover:bg-gray-100">
+      <img src="https://img.icons8.com/color/48/000000/google-logo.png" class="w-5"> Continue with Google
+    </button>
+
+    <!-- ✅ Not a member? Sign up -->
+    <p class="text-gray-600 text-sm mb-2">Not a member? 
+      <span id="openSignup" class="text-red-500 font-semibold cursor-pointer hover:underline">Sign up</span>
+    </p>
+
+    <button id="closeLogin" class="text-gray-400 hover:text-gray-600 mt-2">Close</button>
+  </div>
+</div>
+  <script src="script.js"></script>
+</body>
+</html>

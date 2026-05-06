@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tomato - Login</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styler.css">
+</head>
+
+<body class="bg-gray-100 flex justify-center items-center h-screen font-[Poppins]">
+
+  <div class="bg-white p-10 rounded-2xl shadow-xl w-96 text-center">
+    <h2 class="text-3xl font-bold text-red-500 mb-6">Welcome Back!</h2>
+
+    <input type="email" id="loginEmail" placeholder="Email"
+      class="w-full p-3 mb-4 border rounded-md focus:ring-2 focus:ring-red-400">
+
+    <input type="password" id="loginPassword" placeholder="Password"
+      class="w-full p-3 mb-4 border rounded-md focus:ring-2 focus:ring-red-400">
+
+    <button id="loginSubmit" class="w-full bg-red-500 text-white py-3 rounded-md hover:bg-red-600 mb-4 transition">
+      Login
+    </button>
+
+    <button id="googleLogin" class="border w-full py-3 rounded-md flex justify-center items-center gap-3 mb-4 hover:bg-gray-100">
+      <img src="https://img.icons8.com/color/48/000000/google-logo.png" class="w-5"> Continue with Google
+    </button>
+
+    <p class="text-gray-600 text-sm">Don't have an account?
+<a href="#" id="fakeSignup" class="text-red-500 font-semibold hover:underline">Sign up</a>
+>
+
+    </p>
+  </div>
+
+  <script src="scr.js"></script>
+</body>
+</html>
